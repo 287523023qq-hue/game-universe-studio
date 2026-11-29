@@ -1,7 +1,7 @@
 # 🎮 Game Universe Studio — AI Indie Game Portal & Cutscene Pipeline
 
 [![Agensi Skill](https://img.shields.io/badge/Agensi_Skill-%241.00-2563EB?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/game-universe-studio&utm_source=github_game_studio)
-[![4-in-1 Bundle](https://img.shields.io/badge/4--Skill_Studio_Bundle-%249.99_(Save_41%25)-F59E0B?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_game_studio)
+[![4-in-1 Bundle](https://img.shields.io/badge/4--Skill_Studio_Bundle-%249.99_(Save_33%25)-F59E0B?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_game_studio)
 [![Free QuickCheck](https://img.shields.io/badge/Free_Pre--Flight_Linter-Camera_QuickCheck-10B981?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/camera-prompt-quickcheck&utm_source=github_game_studio)
 [![Live Portal](https://img.shields.io/badge/Live_Demo-gaoyaguo.eu.cc-7C3AED?style=for-the-badge)](https://gaoyaguo.eu.cc)
 [![Merged PR](https://img.shields.io/badge/claude--skills_PR_%231162-Merged_(v2.14.15)-16A34A?style=for-the-badge)](https://github.com/alirezarezvani/claude-skills/pull/1162)
@@ -43,7 +43,7 @@
    ```
 2. **Pre-Flight Cutscene Prompts Free (< 5ms)**:
    - Test any cutscene camera prompt with **[`Camera Prompt QuickCheck`](https://www.agensi.io/r/CREATOR980D20B?to=/skills/camera-prompt-quickcheck&utm_source=github_game_studio)** or **[Live Web Linter](https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck)**.
-3. **Bundle & Save 41% (`$9.99` All-in-One)**:
+3. **Bundle & Save 33% (`$9.99` vs `$14.98` All-in-One)**:
    - Get all 4 production skills together in the **[AI Game & Visual Asset Studio Suite](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_game_studio)**.
 
 ### Upstream Verification & Examples
@@ -66,10 +66,10 @@
 
 [![Live Showcase](https://img.shields.io/badge/Live%20Showcase-AI%20Studio%20Suite-00e5ff?style=for-the-badge&logo=google-chrome&logoColor=white)](https://287523023qq-hue.github.io/ai-cinematic-skills/)
 [![Claude Skills Merged](https://img.shields.io/badge/Claude%20Skills-v2.14.15%20MERGED-10b981?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/alirezarezvani/claude-skills/releases/tag/v2.14.15)
-[![4-in-1 Bundle](https://img.shields.io/badge/4--in--1%20Bundle-$9.99%20(Save%2041%25)-2563eb?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_game_studio)
+[![4-in-1 Bundle](https://img.shields.io/badge/4--in--1%20Bundle-$9.99%20(Save%2033%25)-2563eb?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_game_studio)
 [![Agensi Launch Price](https://img.shields.io/badge/Agensi.io-$1.00%20Starter-ff007f?style=for-the-badge)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/game-universe-studio&utm_source=github_game_studio)
 
-[演示展厅 (Live Showcase)](https://287523023qq-hue.github.io/ai-cinematic-skills/) · [4合1旗舰套餐 ($9.99省41%)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_game_studio) · [蓝V店铺主页](https://www.agensi.io/r/CREATOR980D20B?to=/creators/creator-980&utm_source=github_game_studio) · [技能规范 (SKILL.md)](./SKILL.md)
+[演示展厅 (Live Showcase)](https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck) · [4合1旗舰套餐 ($9.99省33%)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_game_studio) · [蓝V店铺主页](https://www.agensi.io/r/CREATOR980D20B?to=/creators/creator-980&utm_source=github_game_studio) · [技能规范 (SKILL.md)](./SKILL.md)
 
 </div>
 
